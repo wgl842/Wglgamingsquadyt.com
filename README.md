@@ -1,0 +1,2 @@
+# Wglgamingsquadyt.com
+SUBSCRIBERS ONLY
